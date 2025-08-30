@@ -1,0 +1,22 @@
+C:\Users\nickb\source\repos\GEO_Mode_Manager\bin\Debug\GEO_Mode_Manager.exe.config
+C:\Users\nickb\source\repos\GEO_Mode_Manager\bin\Debug\GEO_Mode_Manager.exe
+C:\Users\nickb\source\repos\GEO_Mode_Manager\bin\Debug\GEO_Mode_Manager.pdb
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.csproj.AssemblyReference.cache
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.MainForm.resources
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.Properties.Resources.resources
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.csproj.GenerateResource.cache
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.csproj.CoreCompileInputs.cache
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.exe
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.pdb
+C:\Users\nickb\source\repos\GEO_Mode_Manager\obj\Debug\GEO_Mode_Manager.exe.config
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\bin\Debug\GEO_Mode_Manager.exe.config
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\bin\Debug\GEO_Mode_Manager.exe
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\bin\Debug\GEO_Mode_Manager.pdb
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.csproj.AssemblyReference.cache
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.exe.config
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.MainForm.resources
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.Properties.Resources.resources
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.csproj.GenerateResource.cache
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.csproj.CoreCompileInputs.cache
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.exe
+C:\Users\nickb\source\repos\GEO_Mode_Manager\Source Code\obj\Debug\GEO_Mode_Manager.pdb
